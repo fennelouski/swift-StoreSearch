@@ -134,7 +134,7 @@ class DetailViewController: UIViewController {
       downloadTask = artworkImageView.loadImage(url: largeUrl)
     }
     
-    UIView.transition(with: view, duration: 0.5, options: .transitionCrossDissolve, animations: { _ in
+    UIView.transition(with: view, duration: 0.5, options: .transitionCrossDissolve, animations: {
         self.popupView.isHidden = false
     }, completion: { _ in })
 

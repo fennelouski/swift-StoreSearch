@@ -201,7 +201,7 @@ class LandscapeViewController: UIViewController {
     view.addSubview(label)
   }
   
-  func buttonPressed(_ sender: UIButton) {
+  @objc func buttonPressed(_ sender: UIButton) {
     performSegue(withIdentifier: "ShowDetail", sender: sender)
   }
   
